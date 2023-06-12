@@ -21,8 +21,8 @@ On this site you are a detective tasked with solving case #1124, a murder myster
 * Back pack has limited capacity, so User must drop or consume (delete) items at a certain point
 * User can see the details of any item clicked in their backpack
 
-## Keep track of conversations had:
-
+## Keep track of conversations had (1/2 CRUD):
+* Back end will keep track of people met/conversations (read, create) in order to portray new options/information
 
 ## Bonus Features:
 * User can search the database for people based on names or descriptions
