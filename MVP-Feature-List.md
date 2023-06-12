@@ -5,14 +5,14 @@ On this site you are a detective tasked with solving case #1124, a murder myster
 * User can start new game (sign up) and enter the game as a new character
 * User can start new game as default character (demo user button) and bypass signup
 
+## Notepad (full CRUD):
+* User has access to a notepad, where they can write information they'd like to remember
+* User can also read notes at anytime, as well as update and delete notes
+
 ## Suspect List (3/4 CRUD):
 * Game starts with suspect list full of all characters in the game
 * User can click list and slowly cross off suspects as the information unfolds
 * If User changes mind, can add back suspect to list
-
-## Notepad (full CRUD):
-* User has access to a notepad, where they can write information they'd like to remember
-* User can also read notes at anytime, as well as update and delete notes
 
 ## Backpack (full CRUD):
 * User has access to a backpack(briefcase)
