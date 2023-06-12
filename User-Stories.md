@@ -31,6 +31,11 @@
         * From here I can click any name to cross it off the list
         * If I change my mind, I can click an 'add back' button to easily bring the suspect back into the list
 
+## Solving the Game:
+* On every screen I can click the 'solve the mystery' button
+    * Here I can input a characters name 
+        * This is where I find out whether I was right or not
+
 ## Help Menu:
 * On every screen I have access to a help menu
     * When I click this a window pops up with basic information on what each icon does and how to navigate the game
