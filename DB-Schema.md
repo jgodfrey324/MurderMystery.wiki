@@ -1,3 +1,4 @@
 # DB Schema:
 
-![3EE712BF-BDAC-429B-85E7-4B89672B8294](https://github.com/jgodfrey324/MurderMystery/assets/122331146/fc36cc44-21ce-4cb7-8431-37b0acbc3a94)
+![ACC1A1B5-F9A2-42B6-A887-558F1646EE8B](https://github.com/jgodfrey324/MurderMystery/assets/122331146/cb9ee352-698e-4651-a94c-6e9e9c372d80)
+
