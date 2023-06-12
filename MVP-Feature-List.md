@@ -21,10 +21,11 @@ On this site you are a detective tasked with solving case #1124, a murder myster
 * Back pack has limited capacity, so User must drop or consume (delete) items at a certain point
 * User can see the details of any item clicked in their backpack
 
-## User Login/Deletion:
-* User can 'end game' at anytime, which deletes User
-* User can continue game (login) and pick up from where they left off
+## Keep track of conversations had:
+
 
 ## Bonus Features:
 * User can search the database for people based on names or descriptions
 * User can opt to time their session to see how long the solve takes, and insert their time onto a scoreboard
+* User can 'end game' at anytime, which deletes User
+* User can continue game (login) and pick up from where they left off
