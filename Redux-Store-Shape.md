@@ -11,7 +11,8 @@
             description,
             image
         }
-### backpack: [item_id, item_id, ...]
+### backpack: 
+        [item_id, item_id, ...]
 ### characters: {
         character_id: {
                 first_name,
@@ -27,7 +28,9 @@
                     }
                 }
         }
-### suspect_list: [character_id, character_id, ...]
-### people_met: [character_id, character_id, ...]
+### suspect_list: 
+        [character_id, character_id, ...]
+### people_met: 
+        [character_id, character_id, ...]
        
                     
