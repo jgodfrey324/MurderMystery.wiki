@@ -4,6 +4,12 @@
             last_name,
             username
         }
+    }
+### notes: {
+        note_id: {
+            text
+        }
+    }
 ### items: {
         item_id: {
             name,
@@ -11,6 +17,7 @@
             description,
             image
         }
+    }
 ### backpack: 
         [item_id, item_id, ...]
 ### characters: {
@@ -28,6 +35,7 @@
                     }
                 }
         }
+    }
 ### suspect_list: 
         [character_id, character_id, ...]
 ### people_met: 
