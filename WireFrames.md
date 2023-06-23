@@ -1,9 +1,14 @@
-## Main landing page:
-![A19C849E-C761-4D5E-A36B-23FCFA66BE5B](https://github.com/jgodfrey324/MurderMystery/assets/122331146/c7b97d9a-7ef1-4678-9e89-dadd3f20c08a)
+## Main scene layout:
+![IMG_0067](https://github.com/jgodfrey324/MurderMystery/assets/122331146/da251ba4-5a39-44cc-a6c1-070f6bfafec3)
 
-## New game form:
-![CBDB3F3F-6214-4F3D-8517-A860F397AF55](https://github.com/jgodfrey324/MurderMystery/assets/122331146/6b98fee3-eb3c-486d-a7ea-c657cb85a749)
+## Initial landing page/new game form:
+![IMG_0069](https://github.com/jgodfrey324/MurderMystery/assets/122331146/5a7d54dd-77e8-44c7-b787-848393374970)
 
-# Main layout of game:
-![A155B68D-59A0-4273-8B73-985F6768AEC4](https://github.com/jgodfrey324/MurderMystery/assets/122331146/16377052-db11-4c69-bed9-9e9490326031)
-* all buttons will pop up as modals with appropriate info and functionality
+# Continue game form:
+![IMG_0068](https://github.com/jgodfrey324/MurderMystery/assets/122331146/b031c8b5-3424-4f31-b538-77a1a032e0a2)
+
+# Notepad modal:
+![IMG_0065](https://github.com/jgodfrey324/MurderMystery/assets/122331146/23d7ac19-193e-44b3-b8fc-ccb179e9f79c)
+
+# Suspect modal:
+![IMG_0066](https://github.com/jgodfrey324/MurderMystery/assets/122331146/69683a51-45f5-4931-9b0b-cbb6ffbf729d)
