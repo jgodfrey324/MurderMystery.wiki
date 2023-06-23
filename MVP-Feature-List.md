@@ -1,9 +1,13 @@
 # Welcome to Case 1124!
 On this site you are a detective tasked with solving case #1124, a murder mystery! You are given little information to start with, and must explore the different areas in order to gather clues, and eventually weed out the assailant! This mystery is meant to be solved in under 10 minutes.
 
-## User Sign Up:
+## User Signup:
 * User can start new game (sign up) and enter the game as a new character
 * User can start new game as default character (demo user button) and bypass signup
+
+## User Login:
+* User can continue previous game (login) and enter game where last left off
+* User may not login as default character
 
 ## Notepad (full CRUD):
 * User has access to a notepad, where they can write information they'd like to remember
@@ -27,5 +31,3 @@ On this site you are a detective tasked with solving case #1124, a murder myster
 ## Bonus Features:
 * User can search the database for people based on names or descriptions
 * User can opt to time their session to see how long the solve takes, and insert their time onto a scoreboard
-* User can 'end game' at anytime, which deletes User
-* User can continue game (login) and pick up from where they left off
